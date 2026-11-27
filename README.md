@@ -29,7 +29,7 @@ https://t.me/androidryukimodsdiscussions/108103
 
 ## Download Links and Changelog
 
-v6.0 https://github.com/reiryuki/Dolby-Atmos-Moto-G52-Magisk-Module
+v6.0 https://move2link.co/9ccb4b7
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
